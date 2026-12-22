@@ -16,21 +16,21 @@ PRODUCTS = [
         "category": "Shirts",
         "color": "Black",
         "price": "1299",
-        "image_url": "https://images.unsplash.com/photo-1598033129183-c4f50c736f10",
+        "image_url": "https://alenmeza.com/cdn/shop/files/siyahoxfordgomlek.png?v=1756824866",
     },
     {
         "name": "Classic Black Hoodie",
         "category": "Hoodies",
         "color": "Black",
         "price": "1499",
-        "image_url": "https://images.unsplash.com/photo-1556821840-3a63f95609a7",
+        "image_url": "	https://fearofgod.com/cdn/shop/files/0027_9CS26_KL12_B_1196.jpg?v=1772218526&width=3840",
     },
     {
         "name": "Urban Grey Hoodie",
         "category": "Hoodies",
         "color": "Grey",
         "price": "1699",
-        "image_url": "https://images.unsplash.com/photo-1578681994506-b8f463449011",
+        "image_url": "https://ladywhiteco.com/cdn/shop/files/DSC0526-Edit_cb974c86-9e74-4cc2-bedc-117c21003467.jpg?v=1744909416&width=1920",
     },
     {
         "name": "Essential Denim Jacket",
@@ -44,7 +44,7 @@ PRODUCTS = [
         "category": "Jackets",
         "color": "Black",
         "price": "2999",
-        "image_url": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea",
+        "image_url": "https://eu.sandro-paris.com/dw/image/v2/BCMW_PRD/on/demandware.static/-/Sites-master-catalog/default/dw3390568e/images/hi-res/Sandro_SHPBL01124-20_H_1.jpg",
     },
     {
         "name": "Essential White Tee",
