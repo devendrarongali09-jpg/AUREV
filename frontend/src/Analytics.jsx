@@ -24,7 +24,7 @@ import autoTable from 'jspdf-autotable';
 
 import './Analytics.css';
 
-const API_URL = `${import.meta.env.VITE_API_BASE_URL || 'http://127.0.0.1:8000'}/api/interests/analytics/`;
+const API_URL = `${import.meta.env.VITE_API_BASE_URL || 'https://aurev-backend.onrender.com'}/api/interests/analytics/`;
 
 const COLORS = ['#292721', '#a58b64', '#7b8b78', '#c6bba8'];
 

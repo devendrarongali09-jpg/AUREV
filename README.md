@@ -50,19 +50,28 @@ The platform also includes an analytics dashboard that helps administrators unde
 - Render — Backend web service
 - GitHub — Version control and source code hosting
 
-## AI Product Finder
 
-The AI-assisted product finder accepts natural-language shopping queries and identifies matching products from the AUREV catalog.
+### AI-Assisted Product Finder
 
-Example queries:
+AUREV includes a natural-language product finder that helps customers discover products using simple text queries.
 
+The search functionality uses rule-based query parsing to identify:
+
+- Product categories
+- Product colours
+- Price limits
+- Relevant product attributes
+
+**Example queries:**
 - Black shirts
 - Grey hoodie
 - Men's jackets
 - Black shirts under 1500
 - White T-shirts
 
-The search uses product attributes such as category, color, and price to filter relevant catalog results.
+The parsed search criteria are matched against the product catalogue, and relevant products are returned through the Django REST API.
+
+The current implementation uses rule-based parsing and does not require an external AI model API.
 
 ## Customer Interest Tracking
 
@@ -141,7 +150,7 @@ Run database migrations:
 
 ```bash
 python manage.py migrate
-```
+python manage.py seed_products
 
 Create an administrator account:
 
@@ -162,9 +171,29 @@ Backend development URL: `http://127.0.0.1:8000`
 Open a separate terminal:
 
 ```bash
+
 cd frontend
+
 npm install
+
+Create a `.env` file inside the frontend directory and add:
+
+```env
+VITE_API_BASE_URL=http://127.0.0.1:8000
+```
+
+Start the frontend development server:
+
+```powershell
 npm run dev
+```
+
+For production deployment, set the environment variable in Render:
+
+```env
+VITE_API_BASE_URL=https://aurev-backend.onrender.com
+```
+
 ```
 
 Frontend development URL: `http://localhost:5173`
@@ -178,6 +207,15 @@ The application is deployed using Render.
 - Frontend: Render Static Site.
 - Backend: Render Web Service.
 - Database: PostgreSQL configured through the backend database connection environment variable.
+
+### Database Configuration
+
+AUREV supports PostgreSQL for production deployment.
+
+The Django settings also provide SQLite as a local development fallback when `DATABASE_URL` is not configured.
+
+For production, configure `DATABASE_URL` with your PostgreSQL connection string.
+
 
 Production URLs:
 

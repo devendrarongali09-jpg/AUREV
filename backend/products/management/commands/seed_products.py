@@ -23,7 +23,7 @@ PRODUCTS = [
         "category": "Hoodies",
         "color": "Black",
         "price": "1499",
-        "image_url": "	https://fearofgod.com/cdn/shop/files/0027_9CS26_KL12_B_1196.jpg?v=1772218526&width=3840",
+       "image_url": "https://fearofgod.com/cdn/shop/files/0027_9CS26_KL12_B_1196.jpg?v=1772218526&width=3840",
     },
     {
         "name": "Urban Grey Hoodie",
