@@ -146,11 +146,13 @@ Configure the backend environment variables:
 
 Use a local PostgreSQL database and configure its connection through `DATABASE_URL`.
 
+
 Run database migrations:
 
 ```bash
 python manage.py migrate
 python manage.py seed_products
+```
 
 Create an administrator account:
 
@@ -165,22 +167,38 @@ python manage.py runserver
 ```
 
 Backend development URL: `http://127.0.0.1:8000`
+`
 
-### 3. Frontend setup
 
-Open a separate terminal:
+### 3. Frontend Setup
 
-```bash
+Open a separate terminal from the project root:
 
+```powershell
 cd frontend
-
 npm install
+```
 
 Create a `.env` file inside the frontend directory and add:
 
 ```env
 VITE_API_BASE_URL=http://127.0.0.1:8000
 ```
+
+Start the frontend development server:
+
+```powershell
+npm run dev
+```
+
+Frontend development URL: `http://localhost:5173`
+
+For production deployment, configure this environment variable in Render:
+
+```env
+VITE_API_BASE_URL=https://aurev-backend.onrender.com
+```
+
 
 Start the frontend development server:
 
@@ -238,5 +256,23 @@ Production URLs:
 The objective of AUREV is to demonstrate full-stack web development, product discovery, database-backed customer interest tracking, duplicate prevention, and data-driven business analytics through a modern e-commerce experience.
 
 ---
+
+## Notes for the Reviewer
+
+### Design and Implementation Decisions
+
+AUREV uses a premium, minimal visual design with responsive product cards to make the collection easy to explore on desktop and mobile.
+
+Customer interests are stored in PostgreSQL through the Django REST API. A unique product-and-shopper constraint prevents duplicate interest records.
+
+The product finder uses rule-based natural-language parsing to identify product category, colour, and maximum price. It uses the same product catalogue as the storefront and does not require an external AI API key.
+
+### Known Demo Limitations
+
+- The product finder currently uses rule-based parsing rather than an external generative AI model.
+- Product images depend on their configured image-hosting URLs being available.
+- The catalogue contains fictional sample products and prices for demonstration purposes.
+- The Notify Me feature records interest; it does not send actual email notifications.
+
 
 **AUREV — Modern Menswear. Timeless Intent.**
