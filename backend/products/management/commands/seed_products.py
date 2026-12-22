@@ -61,19 +61,19 @@ PRODUCTS = [
         "image_url": "https://images.unsplash.com/photo-1503341504253-dff4815485f1",
     },
     {
-        "name": "Performance Joggers",
-        "category": "Gym Wear",
-        "color": "Black",
-        "price": "999",
-        "image_url": "https://images.unsplash.com/photo-1552902865-b72c031ac5ea",
-    },
-    {
-        "name": "Active Training Tee",
-        "category": "Gym Wear",
-        "color": "Grey",
-        "price": "699",
-        "image_url": "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c",
-    },
+    "name": "Performance Joggers",
+    "category": "Gym Wear",
+    "color": "Black",
+    "price": "999",
+    "image_url": "https://aurev-frontend.onrender.com/images/performance-joggers.png",
+},
+{
+    "name": "Active Training Tee",
+    "category": "Gym Wear",
+    "color": "Grey",
+    "price": "699",
+    "image_url": "https://aurev-frontend.onrender.com/images/active-training-tee.png",
+},
 ]
 
 
